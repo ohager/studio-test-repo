@@ -1,6 +1,7 @@
 #program name TestProject
 #program description TestProject - a Signum smart contract
 #program activationAmount 1_0000_0000
+#pragma version 2.3
 
 #pragma maxAuxVars 2
 #pragma optimizationLevel 3
